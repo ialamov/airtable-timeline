@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.tl-root {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+}
+
+.tl-axis {
+  position: relative;
+  height: 60px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  overflow: hidden;
+}
+
+.tl-tick {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tl-tick-line {
+  width: 1px;
+  height: 20px;
+  background: #dee2e6;
+  margin-top: 10px;
+}
+
+.tl-tick-label {
+  font-size: 11px;
+  color: #6c757d;
+  margin-top: 5px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tl-lane {
+  position: relative;
+  height: 50px;
+  border-bottom: 1px solid #f1f3f4;
+  background: white;
+}
+
+.tl-lane:nth-child(even) {
+  background: #fafbfc;
+}
+
+.tl-item {
+  position: absolute;
+  top: 8px;
+  height: 34px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 60px;
+}
+
+.tl-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tl-item:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .tl-tick-label {
+    font-size: 10px;
+  }
+  
+  .tl-item {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+}

@@ -1,0 +1,99 @@
+body {
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;
+}
+
+.tl-root {
+  background: #fff;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 8px #0000001a;
+}
+
+.tl-axis {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  height: 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.tl-tick {
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  display: flex;
+  position: absolute;
+  top: 0;
+}
+
+.tl-tick-line {
+  background: #dee2e6;
+  width: 1px;
+  height: 20px;
+  margin-top: 10px;
+}
+
+.tl-tick-label {
+  color: #6c757d;
+  white-space: nowrap;
+  margin-top: 5px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.tl-lane {
+  background: #fff;
+  border-bottom: 1px solid #f1f3f4;
+  height: 50px;
+  position: relative;
+}
+
+.tl-lane:nth-child(2n) {
+  background: #fafbfc;
+}
+
+.tl-item {
+  color: #fff;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 6px;
+  align-items: center;
+  min-width: 60px;
+  height: 34px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all .2s;
+  display: flex;
+  position: absolute;
+  top: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px #0000001a;
+}
+
+.tl-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px #00000026;
+}
+
+.tl-item:active {
+  transform: translateY(0);
+}
+
+@media (width <= 768px) {
+  .tl-tick-label {
+    font-size: 10px;
+  }
+
+  .tl-item {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+}
+/*# sourceMappingURL=timeline.4a5519d3.css.map */
